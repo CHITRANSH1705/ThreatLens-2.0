@@ -10,7 +10,7 @@ app_author_organization - 		My Company
 app_author_locality - 			My Company
 app_author_state - 				Uttar Pradesh
 app_author_country - 			India
-app_password - 					TrW994QtYFPb
+app_password - 					<NOT TO BE SHARED HERE>
 app_versionName - 				versionName "1.0"
 app_versionCode - 				100
 

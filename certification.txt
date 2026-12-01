@@ -5,7 +5,7 @@ of the ThreatLens 2.0 1.0
 app_name - 						ThreatLens 2.0
 app_alias - 					threatlens20
 app_author_name - 				My Company
-app_author_organizational - 	My Company
+app_author_organizational - 	NA
 app_author_organization - 		NA
 app_author_locality - 			NA
 app_author_state - 				Uttar Pradesh

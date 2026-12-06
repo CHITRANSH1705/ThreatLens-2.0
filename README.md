@@ -1,12 +1,5 @@
 # ThreatLens-2.0
-A modern web app to check URLs for security risks using Google Safe Browsing API, ThreatLens helps you quickly determine whether a link is safe before you open it.
-
-
-
-
-
-
-
+A modern web app to check URLs for security risks using Google Safe Browsing API, ThreatLens helps you quickly determine whether a link is safe before you open it
 
 
 
